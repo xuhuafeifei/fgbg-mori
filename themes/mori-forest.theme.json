@@ -72,7 +72,7 @@
     "--border-toggle": "#5ea86d",
     "--border-tooltip": "#6aaf78",
     "--border-window": "#6aaf78",
-    "--caret": "#7a1230",
+    "--caret": "#0050c8",
     "--control-off": "#5ea86d",
     "--fg": "#0e1e10",
     "--fg-button-primary": "#8ec299",
